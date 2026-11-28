@@ -1,5 +1,5 @@
 // Save this file in GitHub as: api/chat.js
-const MODEL = "gemini-2.5-flash";
+const MODEL = "gemini-3.8-flash";
 const SYSTEM = "You are Apna AI, a friendly and helpful assistant. Reply in the same language the user writes in (Hinglish, Urdu or English). Keep answers short, clear and simple.";
 
 module.exports = async (req, res) => {
